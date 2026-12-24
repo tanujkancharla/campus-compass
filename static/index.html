@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Campus Compass</title>
-    <link rel="stylesheet" href="/static/styles.css">
+    <link rel="stylesheet" href="/static/styles.css?v=2">
   </head>
 
   <body>
@@ -16,10 +16,19 @@
         <label for="question">What do you need help finding?</label>
         <textarea id="question"></textarea>
         <button type="button">Ask</button>
+        <div class="examples">
+        <p>Try one of these:</p>
+        <button type="button" class="example-question"
+        data-question="Where can I find advising?">Advising</button>
+        <button type="button" class="example-question"
+        data-question="Where can I get tutoring?">Tutoring</button>
+        <button type="button" class="example-question"
+        data-question="How do I apply for financial aid?">Financial aid</button>
+      </div>
       </form>
 
       <section id="answer" aria-live="polite" aria-atomic="true"></section>
     </main>
-    <script src="/static/app.js?v=2"></script>
+    <script src="/static/app.js?v=3"></script>
   </body>
 </html>

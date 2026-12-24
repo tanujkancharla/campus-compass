@@ -1,6 +1,15 @@
 const questionBox = document.getElementById("question");
 const askButton = document.querySelector("button");
 const answerArea = document.getElementById("answer");
+const exampleButtons = document.querySelectorAll(".example-question");
+
+exampleButtons.forEach(function (exampleButton) {
+  exampleButton.addEventListener("click", function () {
+    questionBox.value = exampleButton.dataset.question;
+    questionBox.focus();
+    answerArea.textContent = "";
+  });
+});
 
 askButton.addEventListener("click", async function () {
   const question = questionBox.value.trim();
