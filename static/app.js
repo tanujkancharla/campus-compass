@@ -10,6 +10,10 @@ askButton.addEventListener("click", async function () {
     return;
   }
 
+  askButton.disabled = true;
+  askButton.textContent = "Searching...";
+  answerArea.textContent = "Searching campus resources...";
+
   try {
     const response = await fetch("/api/ask", {
       method: "POST",
@@ -45,5 +49,8 @@ askButton.addEventListener("click", async function () {
   } catch (error) {
     answerArea.textContent =
       "Couldn't connect to the backend. Check that the server is running.";
+  } finally {
+    askButton.disabled = false;
+    askButton.textContent = "Ask";
   }
 });
