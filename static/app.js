@@ -10,6 +10,12 @@ exampleButtons.forEach(function (exampleButton) {
     answerArea.textContent = "";
   });
 });
+questionBox.addEventListener("keydown", function (event) {
+  if ((event.metaKey || event.ctrlKey) && event.key === "Enter") {
+    event.preventDefault();
+    askButton.click();
+  }
+});
 
 askButton.addEventListener("click", async function () {
   const question = questionBox.value.trim();
