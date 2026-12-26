@@ -1,12 +1,24 @@
 [
   {
-    "keywords": ["international", "visa", "f-1", "i-20", "immigration", "study abroad"],
+    "keywords": [
+      "international",
+      "visa",
+      "f-1",
+      "i-20",
+      "immigration",
+      "study abroad"
+    ],
     "name": "Center for International Education",
     "description": "Find international student and study abroad information.",
     "url": "https://www.csueastbay.edu/cie/"
   },
   {
-    "keywords": ["transfer", "transfer credit", "community college", "transferring"],
+    "keywords": [
+      "transfer",
+      "transfer credit",
+      "community college",
+      "transferring"
+    ],
     "name": "Transfer Student Programs",
     "description": "Find information and support for transfer students.",
     "url": "https://www.csueastbay.edu/transfers/"
@@ -19,8 +31,16 @@
       "course planning",
       "degree plan",
       "choose classes",
+      "graduation requirements",
+      "which classes",
+      "classes to take",
+      "next semester",
       "plan my classes",
-      "graduation requirements"
+      "choose courses",
+      "choose classes",
+      "courses for my degree",
+      "degree planning",
+      "graduation"
     ],
     "name": "Advising Resource Center",
     "description": "Get help connecting with academic advising.",
@@ -43,7 +63,14 @@
     "url": "https://www.csueastbay.edu/financialaid/"
   },
   {
-    "keywords": ["counseling", "counselor", "mental health", "stress", "therapy", "anxiety"],
+    "keywords": [
+      "counseling",
+      "counselor",
+      "mental health",
+      "stress",
+      "therapy",
+      "anxiety"
+    ],
     "name": "Student Health & Counseling Services",
     "description": "Find CSUEB counseling and student health information.",
     "url": "https://www.csueastbay.edu/shcs/counseling/"

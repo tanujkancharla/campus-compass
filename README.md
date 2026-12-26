@@ -17,3 +17,4 @@ This prototype uses keyword matching. It does not use AI yet. It is an independe
 
    ```bash
    source .venv/bin/activate
+- `resources.json` — campus resource details and matching keywords
